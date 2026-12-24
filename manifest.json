@@ -4,7 +4,7 @@
 	"name": "First Light Skip Intro",
 	"description": "Skips the intro video of 007 First Light.",
 	"authors": ["Atampy26"],
-	"frameworkVersion": "3.0.0-beta.5",
+	"frameworkVersion": "3.0.0",
 	"url": "https://github.com/atampy25/fl-skip-intro",
 	"conditions": {
 		"supportedGames": ["fl"]
